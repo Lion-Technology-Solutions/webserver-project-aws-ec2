@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LionTech Academy — Diploma in Infrastructure Engineering & Cyber Security</title>
+  <meta name="description" content="Diploma in Cloud Infrastructure (DevOps) & CyberSecurity. Get job-ready with hands-on labs, projects, and mentorship. Download the curriculum after submitting your contact details." />
+
+  <!-- =========================
+       Social sharing (OG/Twitter)
+       NOTE: For Google Drive images to show on share, the file must be public.
+       ========================= -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="LionTech Academy — Diploma in Infrastructure Engineering & Cyber Security" />
+  <meta property="og:description" content="Diploma in Cloud Infrastructure (DevOps) & CyberSecurity. Download the curriculum after submitting your contact details." />
+  <meta property="og:image" content="https://drive.google.com/uc?export=view&id=1u48bmKkdvXFynvgZ3TCfYMTC3DeDEihg" />
+  <meta property="og:image:secure_url" content="https://drive.google.com/uc?export=view&id=1u48bmKkdvXFynvgZ3TCfYMTC3DeDEihg" />
+  <meta property="og:image:alt" content="LionTech Academy program hero image" />
+  <meta property="og:url" content="" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LionTech Academy — Diploma in Infrastructure Engineering & Cyber Security" />
+  <meta name="twitter:description" content="Diploma in Cloud Infrastructure (DevOps) & CyberSecurity. Download the curriculum after submitting your contact details." />
+  <meta name="twitter:image" content="https://drive.google.com/uc?export=view&id=1u48bmKkdvXFynvgZ3TCfYMTC3DeDEihg" />
+
+  <!-- Favicon (Drive) -->
+  <link rel="icon" href="https://drive.google.com/uc?export=view&id=1u48bmKkdvXFynvgZ3TCfYMTC3DeDEihg" />
+
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:#121a33;
+      --muted:#a8b3cf;
+      --text:#eef2ff;
+      --accent:#57a7ff;
+      --accent2:#7cffb2;
+      --danger:#ff6b6b;
+      --border:rgba(255,255,255,.10);
+      --shadow: 0 18px 45px rgba(0,0,0,.35);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:
+        radial-gradient(900px 500px at 15% 10%, rgba(87,167,255,.22), transparent 60%),
+        radial-gradient(700px 420px at 90% 20%, rgba(124,255,178,.16), transparent 62%),
+        radial-gradient(600px 380px at 50% 100%, rgba(87,167,255,.14), transparent 60%),
+        var(--bg);
+      line-height:1.45;
+    }
+    a{color:inherit}
+    .container{max-width:1100px;margin:0 auto;padding:22px}
+    .nav{
+      display:flex;gap:14px;align-items:center;justify-content:space-between;
+      padding:14px 16px;margin-top:10px;
+      background:rgba(18,26,51,.65);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      backdrop-filter: blur(10px);
+      box-shadow: var(--shadow);
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+    }
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+    .brand img{width:44px;height:44px;border-radius:12px;object-fit:cover;border:1px solid var(--border);background:#0a0f1e}
+    .brand .title{font-weight:800;letter-spacing:.2px}
+    .brand .subtitle{font-size:12px;color:var(--muted);margin-top:2px}
+    .nav .links{display:flex;gap:14px;flex-wrap:wrap;justify-content:flex-end}
+    .nav .links a{
+      text-decoration:none;
+      font-size:14px;
+      color:var(--muted);
+      padding:8px 10px;
+      border-radius:12px;
+      border:1px solid transparent;
+    }
+    .nav .links a:hover{border-color:var(--border);color:var(--text);background:rgba(255,255,255,.03)}
+    .hero{
+      margin-top:18px;
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    .card{
+      background: rgba(18,26,51,.70);
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      backdrop-filter: blur(10px);
+    }
+    .hero-copy{padding:28px}
+    .kicker{
+      display:inline-flex;align-items:center;gap:10px;
+      font-size:12px;color:var(--muted);
+      padding:8px 12px;border-radius:999px;border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+    }
+    .kicker b{color:var(--text)}
+    h1{margin:14px 0 10px;font-size:38px;line-height:1.05}
+    .lead{color:var(--muted);font-size:16px;max-width:58ch}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+    .btn{
+      appearance:none;border:none;cursor:pointer;text-decoration:none;
+      padding:12px 14px;border-radius:14px;font-weight:700;
+      display:inline-flex;align-items:center;gap:10px;
+      transition: transform .08s ease, filter .15s ease, background .15s ease;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.05);
+      color: var(--text);
+    }
+    .btn:hover{filter:brightness(1.06)}
+    .btn:active{transform: translateY(1px)}
+    .btn.primary{
+      background: linear-gradient(90deg, rgba(87,167,255,.95), rgba(124,255,178,.85));
+      color:#071022;border:none;
+    }
+    .btn.danger{
+      background: rgba(255,107,107,.12);
+      border-color: rgba(255,107,107,.35);
+      color:#ffdada;
+    }
+    .hero-media{
+      min-height: 360px;
+      position: relative;
+    }
+    .hero-media img{
+      width:100%;height:100%;object-fit:cover;display:block;
+      filter: saturate(1.05) contrast(1.03);
+    }
+    .hero-badge{
+      position:absolute;left:16px;bottom:16px;right:16px;
+      display:flex;flex-wrap:wrap;gap:10px;
+    }
+    .pill{
+      font-size:12px;color:var(--text);
+      padding:8px 10px;border-radius:999px;
+      background: rgba(0,0,0,.35);
+      border:1px solid rgba(255,255,255,.18);
+      backdrop-filter: blur(6px);
+    }
+
+    .grid{
+      margin-top:18px;
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:18px;
+    }
+    .span-6{grid-column: span 6}
+    .span-7{grid-column: span 7}
+    .span-5{grid-column: span 5}
+    .span-12{grid-column: span 12}
+
+    .section{padding:22px}
+    .section h2{margin:0 0 8px;font-size:22px}
+    .section p{margin:0;color:var(--muted)}
+    .features{
+      margin-top:14px;
+      display:grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap:12px;
+    }
+    .feature{
+      padding:14px;border-radius:16px;border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+    }
+    .feature h3{margin:0 0 6px;font-size:15px}
+    .feature p{margin:0;color:var(--muted);font-size:14px}
+
+    .list{margin-top:12px;display:grid;gap:10px}
+    .list .item{
+      padding:12px 14px;border-radius:16px;border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      display:flex;gap:12px;align-items:flex-start;
+    }
+    .dot{
+      width:10px;height:10px;border-radius:50%;
+      background: linear-gradient(90deg, rgba(87,167,255,1), rgba(124,255,178,1));
+      margin-top:6px;flex:0 0 auto;
+    }
+    .item b{display:block;margin-bottom:2px}
+    .item span{color:var(--muted);font-size:14px}
+
+    .media{
+      display:grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap:12px;
+      margin-top:14px;
+    }
+    .frame{
+      aspect-ratio: 16 / 9;
+      width:100%;
+      border:1px solid var(--border);
+      border-radius: 18px;
+      overflow:hidden;
+      background: rgba(0,0,0,.25);
+    }
+    iframe{width:100%;height:100%;border:0}
+
+    .gallery{
+      margin-top:14px;
+      display:grid;grid-template-columns: 1fr;gap:12px;
+    }
+    .gallery img{
+      width:100%;border-radius:18px;border:1px solid var(--border);
+      display:block;object-fit:cover;
+    }
+
+    .formwrap{
+      margin-top:14px;
+      padding:14px;
+      border-radius:18px;border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+    }
+    form{display:grid;gap:10px}
+    .fields{
+      display:grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap:10px;
+    }
+    label{font-size:12px;color:var(--muted)}
+    input, select, textarea{
+      width:100%;
+      padding:12px 12px;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(8,12,26,.55);
+      color: var(--text);
+      outline: none;
+    }
+    input:focus, select:focus, textarea:focus{
+      border-color: rgba(87,167,255,.6);
+      box-shadow: 0 0 0 4px rgba(87,167,255,.18);
+    }
+    textarea{min-height:96px;resize:vertical}
+    .help{font-size:12px;color:var(--muted);margin-top:8px}
+    .notice{
+      margin-top:10px;
+      font-size:13px;
+      color: #d7e6ff;
+      border: 1px solid rgba(87,167,255,.35);
+      background: rgba(87,167,255,.08);
+      padding:10px 12px;
+      border-radius: 14px;
+      display:none;
+    }
+    .notice.error{
+      color:#ffdada;
+      border-color: rgba(255,107,107,.35);
+      background: rgba(255,107,107,.10);
+    }
+    .dlrow{
+      margin-top:12px;
+      display:flex;gap:10px;align-items:center;flex-wrap:wrap;
+    }
+    .dlrow .locked{font-size:12px;color:var(--muted)}
+    .footer{
+      margin:18px 0 30px;
+      text-align:center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .footer b{color: var(--text)}
+    .tiny{font-size:12px;color:var(--muted)}
+    .divider{height:1px;background:rgba(255,255,255,.10);margin:18px 0}
+
+    @media (max-width: 980px){
+      .hero{grid-template-columns: 1fr}
+      h1{font-size:32px}
+      .features{grid-template-columns:1fr}
+      .media{grid-template-columns:1fr}
+      .fields{grid-template-columns:1fr}
+      .span-6,.span-7,.span-5,.span-12{grid-column: span 12}
+      .nav{position:static}
+    }
+  </style>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "name": "Diploma in Infrastructure Engineering and Cyber Security",
+    "description": "Diploma in Cloud Infrastructure (DevOps) and CyberSecurity by LionTech Academy.",
+    "provider": {
+      "@type": "Organization",
+      "name": "LionTech Academy"
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <div class="container">
+    <!-- NAV -->
+    <div class="nav card">
+      <a class="brand" href="#top" aria-label="LionTech Academy">
+        <img
+          src="https://drive.google.com/uc?export=view&id=1z19dQCNQqEbyg1G9HUAlmjFrN0m-FoP4"
+          alt="LionTech Academy logo"
+        />
+        <div>
+          <div class="title">LionTech Academy</div>
+          <div class="subtitle">Diploma in Infrastructure Engineering & Cyber Security</div>
+        </div>
+      </a>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#curriculum">Curriculum</a>
+        <a href="#media">Media</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#apply">Apply</a>
+      </div>
+    </div>
+
+    <!-- HERO -->
+    <div id="top" class="hero">
+      <div class="card hero-copy">
+        <div class="kicker">
+          <span>🎓</span>
+          <span><b>Diploma</b> in Cloud Infrastructure — <b>DevOps & CyberSecurity</b></span>
+        </div>
+
+        <h1>Become job-ready in Cloud, DevOps, and CyberSecurity.</h1>
+        <p class="lead">
+          A hands-on diploma program designed to help you build real infrastructure skills, deploy secure systems,
+          and develop a portfolio you can present to employers.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn primary" href="#curriculum">Download Curriculum (Gated)</a>
+          <a class="btn" href="#apply">Submit Your Info</a>
+          <a class="btn" href="#media">Watch Media</a>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="tiny">
+          <b>Requirement:</b> You must provide a valid email and contact number before downloading the curriculum.
+        </div>
+      </div>
+
+      <div class="card hero-media" aria-label="Hero image">
+        <img
+          src="https://drive.google.com/uc?export=view&id=1u48bmKkdvXFynvgZ3TCfYMTC3DeDEihg"
+          alt="LionTech Academy hero"
+        />
+        <div class="hero-badge">
+          <span class="pill">✅ Hands-on labs</span>
+          <span class="pill">✅ Cloud + DevOps tooling</span>
+          <span class="pill">✅ Security-first engineering</span>
+          <span class="pill">✅ Portfolio-ready projects</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN GRID -->
+    <div class="grid">
+      <!-- About -->
+      <section id="about" class="card section span-7">
+        <h2>What you’ll learn</h2>
+        <p>
+          You’ll combine infrastructure engineering with security fundamentals—so you can design, deploy, automate, and
+          defend modern cloud environments.
+        </p>
+
+        <div class="features">
+          <div class="feature">
+            <h3>Cloud Foundations</h3>
+            <p>Compute, networking, storage, IAM, cost basics, and cloud architecture patterns.</p>
+          </div>
+          <div class="feature">
+            <h3>DevOps Engineering</h3>
+            <p>CI/CD, Git workflows, IaC (Infrastructure as Code), automation, and observability.</p>
+          </div>
+          <div class="feature">
+            <h3>CyberSecurity</h3>
+            <p>Security controls, threat modeling, incident response, and secure configuration practices.</p>
+          </div>
+          <div class="feature">
+            <h3>Real Projects</h3>
+            <p>Build deployable projects you can showcase: cloud apps, pipelines, and security hardening.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick details -->
+      <section class="card section span-5">
+        <h2>Program highlights</h2>
+        <div class="list">
+          <div class="item"><div class="dot"></div><div><b>Diploma Track</b><span>Cloud Infrastructure — DevOps & CyberSecurity</span></div></div>
+          <div class="item"><div class="dot"></div><div><b>Hands-on Learning</b><span>Practical labs, tools, and step-by-step implementation</span></div></div>
+          <div class="item"><div class="dot"></div><div><b>Portfolio Outcomes</b><span>Projects that demonstrate employable skills</span></div></div>
+          <div class="item"><div class="dot"></div><div><b>Support</b><span>Structured learning experience designed for progression</span></div></div>
+        </div>
+        <div class="help">
+          Tip: Share this page link—your hero image is configured via Open Graph tags for rich previews (requires public Drive access).
+        </div>
+      </section>
+
+      <!-- Curriculum Gate + Download -->
+      <section id="curriculum" class="card section span-12">
+        <h2>Download curriculum (email + contact required)</h2>
+        <p>
+          Provide your email address and contact details. After submission, the download button will unlock.
+        </p>
+
+        <div class="formwrap">
+          <!-- Gated form (Formspree) -->
+          <form id="leadForm" action="https://formspree.io/f/mqedyzze" method="POST" novalidate>
+            <div class="fields">
+              <div>
+                <label for="fullName">Full Name</label>
+                <input id="fullName" name="fullName" type="text" placeholder="e.g., Elvis Tita Lavert" required />
+              </div>
+              <div>
+                <label for="email">Email Address</label>
+                <input id="email" name="email" type="email" placeholder="name@example.com" required />
+              </div>
+              <div>
+                <label for="phone">Phone / Contact Number</label>
+                <input id="phone" name="phone" type="tel" placeholder="e.g., +1 647 000 0000" required />
+              </div>
+              <div>
+                <label for="country">Country</label>
+                <input id="country" name="country" type="text" placeholder="e.g., Canada" required />
+              </div>
+            </div>
+
+            <div class="fields">
+              <div>
+                <label for="track">Interested Track</label>
+                <select id="track" name="track" required>
+                  <option value="Diploma in Cloud Infrastructure - DevOps and CyberSecurity" selected>
+                    Diploma in Cloud Infrastructure — DevOps and CyberSecurity
+                  </option>
+                  <option value="Diploma in Infrastructure Engineering and Cyber Security">
+                    Diploma in Infrastructure Engineering and Cyber Security
+                  </option>
+                </select>
+              </div>
+              <div>
+                <label for="experience">Current Level</label>
+                <select id="experience" name="experience" required>
+                  <option value="" disabled selected>Select one</option>
+                  <option value="Beginner">Beginner</option>
+                  <option value="Intermediate">Intermediate</option>
+                  <option value="Advanced">Advanced</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="message">Message (optional)</label>
+              <textarea id="message" name="message" placeholder="Tell us your goal (e.g., get a DevOps role, move into CyberSecurity, etc.)"></textarea>
+            </div>
+
+            <!-- Helpful metadata -->
+            <input type="hidden" name="source" value="Curriculum download gate (index.html sale page)" />
+            <input type="hidden" name="timestamp" id="ts" value="" />
+
+            <div class="cta-row">
+              <button class="btn primary" type="submit">Submit & Unlock Download</button>
+              <button class="btn danger" type="button" id="resetBtn">Reset</button>
+            </div>
+
+            <div id="noticeOk" class="notice">✅ Submitted successfully. Your curriculum download is now unlocked.</div>
+            <div id="noticeErr" class="notice error">❌ Submission failed. Please try again or check your network connection.</div>
+
+            <div class="dlrow">
+              <a
+                id="downloadBtn"
+                class="btn"
+                href="#"
+                role="button"
+                aria-disabled="true"
+                title="Submit the form first to unlock"
+              >Download Curriculum</a>
+              <span id="lockMsg" class="locked">Locked until email + contact are submitted.</span>
+            </div>
+
+            <div class="help">
+              We collect only basic contact info for enrollment follow-up and support.
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Media -->
+      <section id="media" class="card section span-12">
+        <h2>Media</h2>
+        <p>Watch and learn more about LionTech training and student outcomes.</p>
+
+        <div class="media">
+          <div class="frame">
+            <iframe
+              src="https://www.youtube.com/embed/j2h97KFS-0s"
+              title="LionTech Media 1"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="frame">
+            <iframe
+              src="https://www.youtube.com/embed/LrSmEtjU9P0"
+              title="LionTech Media 2"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section id="gallery" class="card section span-12">
+        <h2>Gallery</h2>
+        <p>Payment reminder (sample image).</p>
+
+        <div class="gallery">
+          <img
+            src="https://drive.google.com/uc?export=view&id=1HDL-dj2maqI0irw-gBR2o-28EfFd8Twu"
+            alt="Payment reminder"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="help">
+          If the image doesn’t load, confirm the Drive file is shared publicly (“Anyone with the link can view”).
+        </div>
+      </section>
+
+      <!-- Apply -->
+      <section id="apply" class="card section span-12">
+        <h2>Submission form (Formspree)</h2>
+        <p>
+          This section uses the same Formspree endpoint and collects students’ basic information.
+          You can customize the fields anytime.
+        </p>
+
+        <div class="formwrap">
+          <form id="applyForm" action="https://formspree.io/f/mqedyzze" method="POST" novalidate>
+            <div class="fields">
+              <div>
+                <label for="a_fullName">Full Name</label>
+                <input id="a_fullName" name="fullName" type="text" required />
+              </div>
+              <div>
+                <label for="a_email">Email</label>
+                <input id="a_email" name="email" type="email" required />
+              </div>
+              <div>
+                <label for="a_phone">Phone</label>
+                <input id="a_phone" name="phone" type="tel" required />
+              </div>
+              <div>
+                <label for="a_country">Country</label>
+                <input id="a_country" name="country" type="text" required />
+              </div>
+            </div>
+
+            <div class="fields">
+              <div>
+                <label for="a_program">Program</label>
+                <select id="a_program" name="program" required>
+                  <option value="" disabled selected>Select program</option>
+                  <option value="Diploma in infrastructure engineering and cyber security">
+                    Diploma in infrastructure engineering and cyber security
+                  </option>
+                  <option value="Diploma in Cloud Infrastructure - DevOps and CyberSecurity">
+                    Diploma in Cloud Infrastructure - DevOps and CyberSecurity
+                  </option>
+                </select>
+              </div>
+              <div>
+                <label for="a_start">Preferred Start</label>
+                <select id="a_start" name="preferredStart" required>
+                  <option value="" disabled selected>Select one</option>
+                  <option value="Immediately">Immediately</option>
+                  <option value="Next intake">Next intake</option>
+                  <option value="In 1-2 months">In 1-2 months</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="a_note">Notes (optional)</label>
+              <textarea id="a_note" name="notes" placeholder="Anything you want us to know (availability, background, goals, etc.)"></textarea>
+            </div>
+
+            <input type="hidden" name="source" value="Application form (index.html sale page)" />
+
+            <div class="cta-row">
+              <button class="btn primary" type="submit">Submit Application</button>
+              <a class="btn" href="#curriculum">Back to Curriculum</a>
+            </div>
+
+            <div id="applyOk" class="notice">✅ Thank you. We received your submission.</div>
+            <div id="applyErr" class="notice error">❌ Submission failed. Please try again.</div>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <div class="footer">
+      <div><b>build by liontech students</b> — 2026 batch</div>
+    </div>
+  </div>
+
+  <script>
+    // ===== Google Drive IDs (provided by you) =====
+    const DRIVE = {
+      curriculumId: "1KlvgvnlIeQXUAJNGP1nZ6x5ZD82Vixd6",
+      // Direct download link for the curriculum PDF:
+      curriculumDownloadUrl: "https://drive.google.com/uc?export=download&id=1KlvgvnlIeQXUAJNGP1nZ6x5ZD82Vixd6"
+    };
+
+    // ===== Helpers =====
+    const $ = (sel) => document.querySelector(sel);
+
+    function setTimestamp() {
+      const now = new Date();
+      $("#ts").value = now.toISOString();
+    }
+
+    function isValidEmail(email) {
+      // Lightweight validation (browser also validates type="email")
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(email).trim());
+    }
+
+    function isNonEmpty(v) {
+      return String(v || "").trim().length > 0;
+    }
+
+    function unlockDownload() {
+      const btn = $("#downloadBtn");
+      btn.href = DRIVE.curriculumDownloadUrl;
+      btn.setAttribute("aria-disabled", "false");
+      btn.classList.add("primary");
+      $("#lockMsg").textContent = "Unlocked. Click to download.";
+    }
+
+    function lockDownload() {
+      const btn = $("#downloadBtn");
+      btn.href = "#";
+      btn.setAttribute("aria-disabled", "true");
+      btn.classList.remove("primary");
+      $("#lockMsg").textContent = "Locked until email + contact are submitted.";
+    }
+
+    // Prevent download if locked
+    $("#downloadBtn").addEventListener("click", (e) => {
+      if ($("#downloadBtn").getAttribute("aria-disabled") === "true") {
+        e.preventDefault();
+        $("#noticeErr").style.display = "block";
+        $("#noticeErr").textContent = "❌ Please submit your email and contact details first to unlock the curriculum download.";
+        setTimeout(() => { $("#noticeErr").style.display = "none"; }, 3500);
+      }
+    });
+
+    // ===== Formspree submit (lead gate form) =====
+    $("#leadForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      $("#noticeOk").style.display = "none";
+      $("#noticeErr").style.display = "none";
+
+      const fullName = $("#fullName").value;
+      const email = $("#email").value;
+      const phone = $("#phone").value;
+      const country = $("#country").value;
+      const experience = $("#experience").value;
+
+      // Enforce email + contact
+      if (!isNonEmpty(fullName) || !isValidEmail(email) || !isNonEmpty(phone) || !isNonEmpty(country) || !isNonEmpty(experience)) {
+        $("#noticeErr").style.display = "block";
+        $("#noticeErr").textContent = "❌ Please complete all required fields (including a valid email and phone).";
+        return;
+      }
+
+      try {
+        const form = e.currentTarget;
+        const formData = new FormData(form);
+
+        const res = await fetch(form.action, {
+          method: "POST",
+          body: formData,
+          headers: { "Accept": "application/json" }
+        });
+
+        if (res.ok) {
+          $("#noticeOk").style.display = "block";
+          unlockDownload();
+          // Optional: reset only message field but keep identity fields
+          // $("#message").value = "";
+        } else {
+          $("#noticeErr").style.display = "block";
+          $("#noticeErr").textContent = "❌ Submission failed. Please try again.";
+        }
+      } catch (err) {
+        $("#noticeErr").style.display = "block";
+        $("#noticeErr").textContent = "❌ Network error. Please try again.";
+      }
+    });
+
+    // Reset gate form + lock download
+    $("#resetBtn").addEventListener("click", () => {
+      $("#leadForm").reset();
+      $("#noticeOk").style.display = "none";
+      $("#noticeErr").style.display = "none";
+      lockDownload();
+      setTimestamp();
+    });
+
+    // ===== Apply form submission (Formspree) =====
+    $("#applyForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      $("#applyOk").style.display = "none";
+      $("#applyErr").style.display = "none";
+
+      const form = e.currentTarget;
+      const formData = new FormData(form);
+
+      // Basic required checks
+      const email = $("#a_email").value;
+      const phone = $("#a_phone").value;
+
+      if (!isValidEmail(email) || !isNonEmpty(phone)) {
+        $("#applyErr").style.display = "block";
+        $("#applyErr").textContent = "❌ Please provide a valid email and phone number.";
+        return;
+      }
+
+      try {
+        const res = await fetch(form.action, {
+          method: "POST",
+          body: formData,
+          headers: { "Accept": "application/json" }
+        });
+
+        if (res.ok) {
+          $("#applyOk").style.display = "block";
+          form.reset();
+        } else {
+          $("#applyErr").style.display = "block";
+        }
+      } catch (err) {
+        $("#applyErr").style.display = "block";
+      }
+    });
+
+    // Init
+    setTimestamp();
+    lockDownload();
+  </script>
+</body>
+</html>
